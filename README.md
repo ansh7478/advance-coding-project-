@@ -26,7 +26,7 @@ This project is suitable for **academic submission** and demonstrates core Pytho
 - Python 3.x  
 - SQLite  
 - JSON  
-- Tkinter (for GUI, if enabled)
+- Tkinter 
 
 ---
 
