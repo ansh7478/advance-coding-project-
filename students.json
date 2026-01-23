@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [
     {
         "id": 12345,
@@ -9,4 +10,17 @@
         "name": "dhanesh kumar ",
         "age": 19
     }
+=======
+[
+    {
+        "id": 12345,
+        "name": "Anshveer Singh",
+        "age": 20
+    },
+    {
+        "id": 112345,
+        "name": "dhanesh kumar ",
+        "age": 19
+    }
+>>>>>>> 7e234e60e5dfd03885feb7c49d1792a677a55049
 ]
