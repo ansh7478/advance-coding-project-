@@ -1,4 +1,13 @@
-# advance-coding-project-
+* How to Run
+1. Install Streamlit:
+   pip install streamlit
+2.Save the Code: Save all the files on a same folder for you to run.
+3. Run the project: Open your terminal or command prompt, naviagte to the directory where you saved the file, and run:
+   streamlit run app.py
+ This will automatically open the project in your web browser and it may take while.
+* If there will any error while opening project just open terminal from app.py and again enter command for streamlit run app.py  
+
+ # advance-coding-project-
 
 # 🎓 Student Management System (Python)
 
