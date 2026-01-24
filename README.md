@@ -9,14 +9,14 @@
 
  # advance-coding-project-
 
-# 🎓 Student Management System (Python)
+# Student Management System (Python)
 
-A simple **Student Management System** built using **Python**, designed to manage student records such as **Student ID, Name, Course**, and related data.  
-This project is suitable for **academic submission** and demonstrates core Python concepts like file handling, JSON, database usage, and modular programming.
+A Student Management System is built using Python, designed to manage student records such as Student ID, Name and related data.  
+This project is for advance coding submission and demonstrates core Python concepts like file handling, JSON, database usage, and modular programming.
 
 ---
 
-## 📌 Features
+##  Features in this project
 
 - Add new students  
 - View student records  
@@ -30,13 +30,10 @@ This project is suitable for **academic submission** and demonstrates core Pytho
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used in this project
 
 - Python 3.x  
 - SQLite  
 - JSON  
 - Tkinter 
 
----
-
-## 📂 Project Structure
